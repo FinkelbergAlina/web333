@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS - Cyberpunk Platformer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-header">
+            <div class="logo">NEXUS</div>
+            <div class="hud">
+                <div class="hud-item">
+                    <span class="label">SCORE</span>
+                    <span class="value" id="score">0</span>
+                </div>
+                <div class="hud-item">
+                    <span class="label">LEVEL</span>
+                    <span class="value" id="level">1</span>
+                </div>
+                <div class="hud-item">
+                    <span class="label">HEALTH</span>
+                    <span class="value" id="health">100</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-container">
+            <canvas id="gameCanvas"></canvas>
+        </div>
+
+        <div class="game-footer">
+            <div class="controls-info">
+                <span class="key-info">
+                    <kbd>A</kbd> / <kbd>D</kbd> - Move
+                </span>
+                <span class="key-info">
+                    <kbd>SPACE</kbd> - Jump
+                </span>
+                <span class="key-info">
+                    <kbd>P</kbd> - Pause
+                </span>
+            </div>
+        </div>
+
+        <!-- Меню паузы -->
+        <div class="pause-menu" id="pauseMenu">
+            <div class="pause-content">
+                <h2>PAUSED</h2>
+                <button id="resumeBtn" class="menu-btn">Resume</button>
+                <button id="restartBtn" class="menu-btn">Restart</button>
+                <button id="mainMenuBtn" class="menu-btn">Main Menu</button>
+            </div>
+        </div>
+
+        <!-- Главное меню -->
+        <div class="main-menu" id="mainMenu">
+            <div class="menu-content">
+                <div class="menu-title">NEXUS</div>
+                <div class="menu-subtitle">Cyberpunk Platformer</div>
+                <button id="startBtn" class="menu-btn primary">Start Game</button>
+                <button id="creditsBtn" class="menu-btn">Credits</button>
+            </div>
+        </div>
+
+        <!-- Экран завершения уровня -->
+        <div class="level-complete" id="levelComplete">
+            <div class="complete-content">
+                <h2>LEVEL COMPLETE!</h2>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-label">Score</span>
+                        <span class="stat-value" id="completeScore">0</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Crystals</span>
+                        <span class="stat-value" id="completeCrystals">0</span>
+                    </div>
+                </div>
+                <button id="nextLevelBtn" class="menu-btn primary">Next Level</button>
+            </div>
+        </div>
+
+        <!-- Game Over -->
+        <div class="game-over" id="gameOver">
+            <div class="gameover-content">
+                <h2>GAME OVER</h2>
+                <div class="final-score">
+                    <span class="label">Final Score</span>
+                    <span class="value" id="finalScore">0</span>
+                </div>
+                <button id="restartGameBtn" class="menu-btn primary">Try Again</button>
+                <button id="mainMenuBtn2" class="menu-btn">Main Menu</button>
+            </div>
+        </div>
+
+        <!-- Credits -->
+        <div class="credits-screen" id="creditsScreen">
+            <div class="credits-content">
+                <h2>CREDITS</h2>
+                <div class="credits-text">
+                    <p><strong>Created with</strong></p>
+                    <p>HTML5 Canvas + Vanilla JavaScript</p>
+                    <p style="margin-top: 20px; font-size: 14px;">
+                        <strong>AI-Assisted Development</strong><br>
+                        This platformer was created with assistance from ChatGPT and DeepSeek.<br>
+                        Development time: ~2 hours<br>
+                        <br>
+                        <strong>Features developed with AI:</strong><br>
+                        • Game physics engine and collision system<br>
+                        • Particle effects and animations<br>
+                        • Level design and enemy AI<br>
+                        • UI/UX implementation<br>
+                    </p>
+                </div>
+                <button id="backFromCreditsBtn" class="menu-btn primary">Back</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
